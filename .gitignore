@@ -1,0 +1,55 @@
+# Build directories
+build/
+
+# Visual Studio artifacts
+.vs/
+.vscode/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.sln.docstates
+
+# CMake artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Compiled binaries and libraries
+*.exe
+*.obj
+*.o
+*.a
+*.so
+
+# IDE artifacts
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.editorconfig
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS specific files
+Thumbs.db
+.directory
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.pdb
+
+# Third-party temporary files (keep the directory, ignore generated content)
+third_party/**/*.o
+third_party/**/*.obj
+third_party/**/*.tmp
