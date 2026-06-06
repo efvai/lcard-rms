@@ -60,6 +60,7 @@ Key parameters in `main.cpp` by default:
 | `LTR11_SLOT` | 1 | Slot number for LTR11 module |
 | `LTR11_TARGET_FREQUENCY` | 10000 Hz | ADC sampling frequency |
 | `LTR11_CHANNELS` | 2 | Number of LTR11 channels |
+| `LTR22_SLOT` | 2 | Slot number for LTR22 module |
 | `LTR22_CHANNELS` | 4 | Number of LTR22 channels |
 | `BLOCK_SIZE_BASE` | 1000 | Base block size for data buffers |
 | `DEFAULT_TIMEOUT` | 1000 ms | Receive timeout for device communication |
